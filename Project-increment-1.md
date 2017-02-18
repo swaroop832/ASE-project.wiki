@@ -6,6 +6,8 @@
                                                      &
                                                 Increment-1
 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/icon.jpg)
+
 
 Team – 3
 
@@ -60,13 +62,13 @@ We had the issues regarding
 
 Creating Logo & Title, Designing UML and Class Diagrams, Designing Wireframe Diagrams, Login and Registration Pages, Home Page, Running the Application in Mobile, Preparing Documentation.
 
-![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/login%20wire.png)
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/burn%20down%201.png)
 
 Project Timeline, Members, Task Performed
 
 The below screenshot gives an idea regarding the issues and state of the issues.
 
-![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/register%20wire.png)
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/issue%20board.jpg)
 
 Burn-Down Chart:
 
@@ -96,180 +98,51 @@ We shall use below mentioned API’s in the upcoming increments to implement the
  
 1)	Login Page (wireframe):
 
- 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/login%20wire.png) 
 
 2)	Register Page (wireframe):
 
- 
-
+ ![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/register%20wire.png)
 
 3)	Home Page (wireframe):
 
- 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/home%20wire.png)
+
 Class Diagram:
 
-
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/class%20dig.png)
  
-
-
-
-
-
-
 Case Diagram:
 
- 
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/user%20case%20dig.png) 
 
 Sequence Dig:
 
- 
-
-
-
-
-
-
-
-
-
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/sequence%20dig.jpg) 
 
 Architecture:
 
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-User Stories:
-
-
-
-       I am a	   
-   My Purpose.	
-     Benefit
-
-
-    
-
-
-
-        User.
-
-
-
-
-	Remind
-
-Set Remainder	
-Notifies the activities.
-	Wake
-
-Set Alarm	
-Wakes me up with a interesting puzzle.
-	Destination Alarm
-To have an alarm while travelling 	Notifies the places we need to visit by dropping a pin in the map using google maps.
-
-
-
-
-
-
-
-
-
-
-Testing
-
-Cases for Register and Login Pages:
-
-
-Cases	
-Description for Test case	
-Results Expected	
-Genuine Result
-
-Login	
-Please enter Invalid Username & Password	
-It is Error	
-It is Success
-
-Login	
-Please enter Invalid Username & Valid Password	
-It is Error	
-It is Success
-
-Login	
-Please enter Valid Username & Invalid Password	
-It is Error	
-It is Success
-
-Login	
-Enter Valid Username & Valid Password	
-Logged into Home Page	
-It is Success
-
-SignUp	
-Email ID should end with @mail.com	
-Invalid Mail	
-It is Success
-
-SignUp	
-Length of Password should have minimum 8 characters	
-Password Weak	
-It is Success
-
-SignUp	
-Password column and Confirm Password column should match	
-Registers shall be Directed to Login Page	
-It is Success
-
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/architecture%20dig.jpg) 
 
 5. Project Implementation 
 
                We implemented the TimeKeeper App in Android Studio and run it on the Android device. Screen shots shows how the application is run.
 
- 
- 
- 
- 
- 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/register%20page.png)
 
- 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/creating%20acc.png)
 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/login%20fb.png)
 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/loginpage%201.png)
 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/loginpage.png)
 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/authenticating.png)
 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/facebook%20login.jpg)
 
-
-
-GitHub URL:  https://github.com/swaroop832/ASE-project
-
-Wiki Page: 
+![](https://github.com/swaroop832/ASE-project/blob/master/project%20incriment%201/documentation/homepage.png)
 
 6. Project Management 
 
